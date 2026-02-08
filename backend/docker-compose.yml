@@ -1,0 +1,9 @@
+services:
+  django:
+    ports: ["8000:8000"]
+
+  fastapi:
+    ports: ["8001:8000"]
+
+  db:
+    image: postgres
